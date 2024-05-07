@@ -5,7 +5,7 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
 ### Administrationshandbuch
 
   * Installationsanleitungen
-     * [Installation](Administration/Installation)
+     * [[Installation](Administration/Installation)]
      * [Abhängigkeiten](administration/Abhängigkeiten)
   * Konfiguration
      * [Übersicht](administration/konfiguration)
