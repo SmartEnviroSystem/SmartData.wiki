@@ -6,30 +6,30 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
 
   * Installationsanleitungen
      * [Installation](Administration_Installation)
-     * [Abhängigkeiten](administration/Abhängigkeiten)
+     * [Abhängigkeiten](Administration_Abhängigkeiten)
   * Konfiguration
-     * [Übersicht](administration/konfiguration)
-     * [Datenbankanbindung](administration/datenbankanbindung)
-     * [Datenbankschutz](administration/datenbankschutz)
+     * [Übersicht](Administration_konfiguration)
+     * [Datenbankanbindung](Administration_Datenbankanbindung)
+     * [Datenbankschutz](Administration_Datenbankschutz)
   * Hilfe bei Fehlern
-     * [FAQ](Administration/FAQ)
+     * [FAQ](Administration_FAQ)
 
 ### Benennungen
 
-- [Begriffstabelle](Benennungen/Datenbankbegriffe)
+- [Begriffstabelle](Benennungen_Datenbankbegriffe)
 
 ### Funktionen
 
-- [Funktionsübersicht](Funktionen/Uebersicht)
-- [StorageResource](Funktionen/StorageResource) (Dateindatei- / Datenbank-verwaltung)
+- [Funktionsübersicht](Funktionen_Übersicht)
+- [StorageResource](Funktionen_StorageResource) (Dateindatei- / Datenbank-verwaltung)
     - Storage (Datenbank(mongodb) / Datenbankschema(postgres)) anlegen
     - Storge löschen
     - Verfügbare Collections (Collection (mongodb) / Tabellen (postgres)) auflisten
-- [CollectionResource](Funktionen/CollectionResource) (Collection- / Tabellen-verwaltung)
+- [CollectionResource](Funktionen_CollectionResource) (Collection- / Tabellen-verwaltung)
     - Eine Collection inkl. Attribute anlegen
     - Einer Collection Attribute hinzufügen
     - Attribute einer Collection abfragen (inkl. Datentypen)
-- [RecordsResource](Funktionen/RecordsResource) (Datenzugriff)
+- [RecordsResource](Funktionen_RecordsResource) (Datenzugriff)
     - Datensätze anlegen
        - Einen Datensatz anlegen (per JSON-Objekt)
        - Mehrere Datensätze anlegen (per JSON-Array)
@@ -44,7 +44,7 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
        - Filter
            - Datensätze bei denen ein Attribut einen bestimmten Wert besitzt
            - Datensätze bei denen ein Attribut einen Wert größer, kleiner, ungleich, ...
-    - [Joins](Funktionen/Joins)
+    - [Joins](Funktionen_Joins)
        - Abruf von Datensätzen mit den verknüpften Datensätzen einer 1:n verbundenen Tabelle
        - Abruf von Datensätzen aus einer über eine Verbindungtabelle (m:n) verbundenen Tabelle 
 
@@ -54,10 +54,10 @@ Die vollständige Dokumentation der REST-Schnittstellen finden Sie nach Start de
 
 Hier finden Sie Beispiele und Anleitung zur Umsetzung konkreter Anwendungsfälle
 
-- [Labeling](anwendungen/labeling)
+- [Labeling](Anwendungen_Labeling)
 
 ### Entwicklerhandbuch
 
   * Entwicklungsumgebung und Build-Konfiguration
-     * [Build-Prozess](Entwicklung/Build-Prozess)
-     * [Bibliotheken](Entwicklung/Bibliotheken)
+     * [Build-Prozess](Entwicklung_Builds)
+     * [Bibliotheken](Entwicklung_Bibliotheken)
