@@ -11,9 +11,8 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
      * [Übersicht](administration/konfiguration)
      * [Datenbankanbindung](administration/datenbankanbindung)
      * [Datenbankschutz](administration/datenbankschutz)
-     * [Specification proposal](administration/specproposal)
   * Hilfe bei Fehlern
-     * [Häufige Probleme](administration/Häufige Probleme)
+     * [FAQ](Administration/FAQ)
 
 ### Benennungen
 
