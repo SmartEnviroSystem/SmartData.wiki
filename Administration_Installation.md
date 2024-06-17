@@ -28,10 +28,12 @@
 4. Deploy der SmartData.war
    1. Über Applications dann auf Deploy klicken und die .war-Datei auswählen
    2. Über http://localhost:8080/openapi bzw. http://localhost:8080/swagger Verfügbarkeit prüfen
+5. Konfiguration (optional)
+   1. Estellen Sie eine [Konfigurationsdatei](Administration_konfiguration) für weitere Optionen.
 
 ## Installation zusätzlicher Instanzen
 
-Zusätzliche Instanzen können über das Deployen der Anwendung unter einem anderen Anwendungsnamen angelegt werden. Die zusätzlichen Instanzen können denselben Connection-Pool verwenden, oder einen anderen.
+Zusätzliche Instanzen können über das Deployen der Anwendung unter einem anderen Anwendungsnamen angelegt werden. Die zusätzlichen Instanzen können denselben Connection-Pool verwenden, oder einen anderen. Soll ein anderer Connection-Pool verwendet werden, ist eine Konfigurationsdatei notwendig.
 
 Siehe auch:
 - [Datenbankanbindung](administration/datenbankanbindung)
@@ -47,7 +49,7 @@ Soll mit Geodatentypen in der Datenbank gearbeitet werden, ist Folgendes zu beac
 
 ## Datenbankseitige Skripte
 
-Die Datenbank kann um weitere Funktionen zur Information externer Anwendungen erweitert werden. Dafür müssen die folgenden Skripte auf er Datenbank ausgeführt werden:
+Die Datenbank kann um weitere Funktionen zur Information externer Anwendungen erweitert werden. Diese Erweiterungen sind optional. Dafür müssen die folgenden Skripte auf er Datenbank ausgeführt werden:
 
 Hinweise:
 - SCHEMANAME jeweils durch den Namen des Schemas austauschen
