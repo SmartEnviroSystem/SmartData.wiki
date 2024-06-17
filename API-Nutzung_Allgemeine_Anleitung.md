@@ -5,10 +5,10 @@ Die SmartData API kann mit Tools wie Postman, JavaScript oder einfach über eine
 Postman eignet sich, um Anfragen aufzubauen und auszutesten.
 
 1. Öffnen Sie Postman
-2. Legen Sie ein neues Request an (wenn Sie nicht wissen, wie das geht, schauen Sie bitte in der Postman-Anleitung nach)
+2. Legen Sie ein neues Request an (schauen Sie ggf. in der Postman-Anleitung nach)
 3. Tragen Sie die Basis-URL in die Adressleiste ein. Die Basis-URL, ist die URL ihres Servers plus der Pfad zur deployten SmartData-Instanz
 z.B. `http://localhost:8080/SmartData`
-4. Ergänzen Sie den Pfad zu der von Ihnen gewünschten Ressource (storage,collection oder records)
+4. Ergänzen Sie den Pfad zu der von Ihnen gewünschten Ressource (storage, collection oder records)
 z.B. 'http://localhost:8080/SmartData/smartdata/records/' (Zugriff auf Datensätze)
 5. Ergänzen Sie den Pfad mit dem Funktionsnamen (bei Funktions-Resourcen), oder Datenobjektnamen (bei Daten-Resourcen)
 z.B. 'http://localhost:8080/SmartData/smartdata/records/MEINE_TABELLE' (Zugriff auf Daten in MEINE_TABELLE)
