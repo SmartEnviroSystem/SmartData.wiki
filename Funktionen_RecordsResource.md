@@ -26,6 +26,15 @@ Ausnahmen:
    * **testReCreateSetSimple()**
    * Es wird mit Status 409 (Conflict) und einer entsprechenden Fehlermeldung geantwortet.
 
+**Beispiel:**
+
+Methode: POST
+
+URL:     http://localhost:8080/SmartData/smartdata/records/my_table?storage=smartmonitoring
+
+Payload: `{"name":"Neuer Datensatz", "desc": "Dies ist der Inhalt des neuen Datensatzes"}`
+
+
 ## Funktion 2: Anlegen mehrerer Datensätze
 
 1. Es werden mehrere Datensätze auf einmal übermittelt mit Key-Value Paaren
