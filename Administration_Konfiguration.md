@@ -1,7 +1,7 @@
 SmartData kann in einigen Belangen konfiguriert werden. Diese Seite gibt einen Überblick über die Konfigurationsmöglichkeiten.
 
 ## Konfigurationsdatei
-Die Konfigurationsdatei muss im config-Verzeichnis der Payara-Domäne liegen (z.B. /opt/payara/domains/domain1/config/). Sie muss so benannt sein wie der Name, unter dem die SmartData-Instanz deployed wurde plus Prefix _config.properties. (z.B. /opt/payara/domains/domain1/config/SmartDataMeineApp_config.properties)
+Die Konfigurationsdatei muss im config-Verzeichnis der Payara-Domäne liegen (z.B. /opt/payara/domains/domain1/config/). Sie muss so benannt sein wie der Name, unter dem die SmartData-Instanz deployed wurde plus Postfix _config.properties. (z.B. /opt/payara/domains/domain1/config/SmartDataMeineApp_config.properties)
 
 ## Konfigurationseinstellungen
 
