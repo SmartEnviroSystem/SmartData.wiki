@@ -46,6 +46,14 @@ Payload: `{"name":"Neuer Datensatz", "desc": "Dies ist der Inhalt des neuen Date
    * Die Datensätze werden der angegebenen Tabelle hinzugefügt
    * Es wird mit Status 201 CREATED geantwortet und die ID des angelegten Datensatzes zurückgegeben
 
+**Beispiel:**
+
+Methode: POST
+
+URL:     http://localhost:8080/SmartData/smartdata/records/my_table?storage=smartmonitoring
+
+Payload: `[{"name":"Neuer Datensatz", "desc": "Dies ist der Inhalt des neuen Datensatzes"},{"name":"Neuer Datensatz 2", "desc": "Dies ist der Inhalt des neuen Datensatzes 2"}]`
+
 ## Funktion 3: Datensätze abrufen
 
 1. Abfrage aller verfügbaren Datensätze
