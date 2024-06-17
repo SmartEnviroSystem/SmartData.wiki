@@ -1,13 +1,17 @@
-Die Datenbankanbindung kann über eine Konfigurationsdatei konfiguriert werden.
+Die Datenbankanbindung wird immer aus dem JDBC-Resourcen des Payaras verwendet. Sie können die zu verwendende JDBC-Resource in der Konfigurationsdatei festlegen.
 
-Hinweis: Wird keine Datenbankanbindung konfiguriert wird automatisch eine postgre-Datenbank unter der JDBC-Resource "jdbc/SmartData" erwartet.
+Hinweis: Wird keine Datenbankanbindung konfiguriert, wird automatisch eine postgre-Datenbank unter der JDBC-Resource "jdbc/SmartData" erwartet.
 
-Konfiguration der Datenbankanbindung:
+Konfigurationseinträge für die Datenbankanbindung:
 
-1. Falls sie noch nicht existiert, legen Sie die Datei "IHRAPPLICATIONNAME_config.properties" im config-Verzeichnis des Webservers an (z.B. payara5/glassfish/domains/domain1/config)
-2. Fügen Sie in der Datei die Konfigurationseinträge für die Datenbank hinzu
-     1. Postgredatenbank:
-     `postgres.jndi = Name der JDBC Resource // z.B. jdbc/SmartData`
-     2. mongodb:
-     `mongo.url = Mongodb URL // z.B. mongodb://localhost:27017`
-3. Sie sollten die Webapplikation nach Ändern der Datenbankeinstellung neu starten
+|Datenbanktyp|Konfigurationseintrag|Erläuterung                                    |
+|------------|---------------------|-----------------------------------------------|
+|postgres    |postgres.jndi        |Name der JDBC Resource // z.B. jdbc/SmartData` |
+|mongodb     |mongo.url            |Mongodb URL // z.B. mongodb://localhost:27017` |
+
+Beispiel-Konfigurationsdatei:
+
+`postgres.jndi = jdbc/SmartMonitoringGewaesser`
+
+Hinweis:
+Nach einer Änderung der Konfigurationsdatei starten Sie die SmartData-Instanz neu, damit die Änderungen wirksam werden. Ein Neustart kann durch reload der Application in der Payara-Admin-Oberfläche erfolgen, oder durch kompletten Neustart des Servers.
