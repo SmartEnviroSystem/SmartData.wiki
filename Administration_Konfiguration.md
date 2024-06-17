@@ -5,11 +5,13 @@ Die Konfigurationsdatei muss im config-Verzeichnis der Payara-Domäne liegen (z.
 
 ## Konfigurationseinstellungen
 
-| Eintrag       | Beschreibung                                                                |
-|---------------|-----------------------------------------------------------------------------|
-| postgres.jndi | JNDI-Name der JDBC Ressource über die der Datenbankzugriff erfolgen soll    |
-| hardLimit     | Maximale Anzahl an Datensätzen, die mit einer Anfrage abgefragt werden kann |
-| smartuser.url | URL unter der das SmartUser erreichbar ist, für die Zugriffsabsicherung     |
-| smartuser.apptoken | Token für die App um die Überprüfungsberechtigung zu bekommen          |
-| debugmode     | Aktiviert den debug-Modus mit erweiterten Konsolenausgaben                  |
+| Eintrag            | Beschreibung                                                                |
+|--------------------|-----------------------------------------------------------------------------|
+| postgres.jndi      | JNDI-Name der JDBC Ressource, über die der Datenbankzugriff erfolgen soll   |
+| defaultstorage     | Name des Storage der standardmäßig genutzt werden soll (default=public)     |
+| hardLimit          | Maximale Anzahl an Datensätzen, die mit einer Anfrage abgefragt werden kann |
+| smartuser.url      | URL, unter der das SmartUser erreichbar ist, für die Zugriffsabsicherung    |
+| smartuser.apptoken | Token für die App, um die Überprüfungsberechtigung zu bekommen              |
+| debugmode          | Aktiviert den debug-Modus mit erweiterten Konsolenausgaben                  |
+
 
