@@ -18,6 +18,10 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
 
 - [Begriffstabelle](Benennungen_Datenbankbegriffe)
 
+### API-Nutzung
+
+- [Allgemeine Anleitung](API-Nutzung_Allgemeine_Anleitung)
+
 ### Funktionen
 
 - [Funktionsübersicht](Funktionen_Übersicht)
