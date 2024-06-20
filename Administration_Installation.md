@@ -10,13 +10,14 @@
 ## Einfache Installation
 
 1. Datenbank anlegen
-   1. Datenbank und Schema auf dem DB-Server anlegen
-   2. Tabellen anlegen
+   1. Datenbanknutzer anlegen (Sichern Sie jede Datenbank mit einem eigenen Benutzer und Passwort)
+   2. Datenbank und Schema auf dem DB-Server anlegen
+   3. Tabellen anlegen
 2. Anlegen eines Connection-Pools im Payara
    1. Der postgres jdbc Treiber muss im Payara installiert sein
    2. Payara Admin-Oberfläche öffnen (http://localhost:4848)
    3. Unter Resources / JDBC / JDBC Connection Pools auf "new" klicken
-   4. Pool-Namen eingeben
+   4. Pool-Namen eingeben (z.B. SmartData)
    5. Connection-Type: javax.sql.ConnectionPoolDataSource
    6. Databasevendor: postgresql
    7. Auf next klicken
@@ -27,9 +28,9 @@
    3. Pool-Name: Den zuvor angelegten auswählen
 4. Deploy der SmartData.war
    1. Über Applications dann auf Deploy klicken und die .war-Datei auswählen
-   2. Über http://localhost:8080/openapi bzw. http://localhost:8080/swagger Verfügbarkeit prüfen
+   2. Prüfen Sie über http://localhost:8080/SmartData die Verfügbarkeit, unter dem Abschnitt "Tabellen" sehen Sie, welche Tabellen die API erkennt.
 5. Konfiguration (optional)
-   1. Estellen Sie eine [Konfigurationsdatei](Administration_konfiguration) für weitere Optionen.
+   1. Erstellen Sie eine [Konfigurationsdatei](Administration_konfiguration) für weitere Optionen.
 
 ## Installation zusätzlicher Instanzen
 
@@ -40,7 +41,7 @@ Siehe auch:
 
 ## Einrichten der Datenbank
 
-Grundsätzlich kann SmartData mit jeder postgre-Datenbank verwendet werden, ohne das eine spezielle Konfiguration der Datenbank notwendig ist.
+Grundsätzlich kann SmartData mit jeder postgre-Datenbank verwendet werden, ohne dass eine spezielle Konfiguration der Datenbank notwendig ist.
 
 ### Hinweise für die Verwendung von Geodaten
 
