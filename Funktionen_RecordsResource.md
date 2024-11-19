@@ -960,3 +960,84 @@ Filter-Parameter:
 
 1. Anfrage unter Angabe des sin-Filters
 2. Antwort mit den Datensätzen, bei denen die Geometrie identisch ist mit der angegegebenen.
+
+## Funktion 58: Geometrie: Geschlossene-Geometrie-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz geschlossen ist.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sic                |
+
+1. Anfrage unter Angabe des sic-Filters
+2. Antwort mit den Datensätzen, bei denen die Geometrie geschlossen ist.
+
+## Funktion 59: Geometrie: Simple-Geometrie-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz simpel ist.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sis                |
+
+1. Anfrage unter Angabe des sis-Filters
+2. Antwort mit den Datensätzen, bei denen die Geometrie simpel ist.
+
+## Funktion 60: Geometrie: Gültige-Geometrie-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz gültig ist.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | siv                |
+
+1. Anfrage unter Angabe des siv-Filters
+2. Antwort mit den Datensätzen, bei denen die Geometrie gültig ist.
+
+## Funktion 61: Geometrie: Überlappend-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz und die gegebene Geometrie mindestens einen gemeinsamen Punkt haben.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sov                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des sov-Filters
+2. Antwort mit den Datensätzen, bei denen die Geometrie sich mit der gegebenen überschneidet.
+
+## Funktion 62: Geometrie: Berührend-Filter
+
+Es werden Datensätze abgefragt, bei denen sich die Geometrie im Datensatz und die gegebene Geometrie berühren.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sto                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des sto-Filters
+2. Antwort mit den Datensätzen, bei denen sich die Geometrie mit der gegebenen berührt.
+
+## Funktion 63: Geometrie: Beinhaltet-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz innerhalb der gegebenen Geometrie liegt.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | swi                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des swi-Filters
+2. Antwort mit den Datensätzen, deren Geometrie sich innerhalb der gegebenen befindet.
