@@ -933,3 +933,16 @@ Filter-Parameter:
 1. Anfrage unter Angabe des sdi-Filters
 2. Antwort mit den Datensätzen, deren Geometrie sich nicht innerhalb der angegebenen Geometrie befinden.
 
+## Funktion 56: Geometrie: Gleiche-Geometrie-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz identisch ist, mit der gegebenen Geometrie.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | seq                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des seq-Filters
+2. Antwort mit den Datensätzen, bei denen die Geometrie identisch ist mit der angegegebenen.
