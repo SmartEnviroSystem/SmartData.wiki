@@ -863,3 +863,29 @@ fetch('localhost:8080/SmartDataGewaesser/smartdata/records/faehrkanal_meta?stora
     }
   });
 ```
+
+## Funktion 52: Geometrie: Radius-Filter
+
+Es werden Datensätze abgefragt, die ein geometrisches Datum beinhalten und bei denen dieses geometrische Datum innerhalb eines angegebenen Radius um einen angegebenen Punkt befindet.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sir                |
+|Longitude         |Longitude des zentralen Punktes            | 8.90445113182068   |
+|Latitude          |Latitude des zentralen Punktes             | 52.296275868437334 |
+|Radius            |Radius in dem gesucht werden soll in Meter | 1000               |
+
+1. Anfrage unter Angabe des sir-Filters
+2. Antwort mit den Datensätzen, bei denen sich der wert der angegebenen geometrischen Spalte innerhalb des angegebenen Radius um den angegebenen Punkt befindet.
+
+Beispiel:
+```
+fetch('localhost:8080/SmartData/smartdata/records/tbl_location?storage=smartmonitoring&filter=coordinates,sir,8.90445113182068,52.296275868437334,4326,1000', {
+    method: "GET",
+    headers: {
+      "Content-Type": "text/csv"
+    }
+  });
+```
