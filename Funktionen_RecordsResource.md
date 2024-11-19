@@ -904,3 +904,20 @@ Filter-Parameter:
 1. Anfrage unter Angabe des sco-Filters
 2. Antwort mit den Datensätzen, bei denen sich die angegebene Geometrie innerhalb der Geometrie des Datensatzes befindet.
 
+
+## Funktion 54: Geometrie: Kreuzt-Filter
+
+Es werden Datensätze abgefragt, bei denen die angegebene Geometrie die Geometrie im Datensatz kreuzt.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | scr                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des scr-Filters
+2. Antwort mit den Datensätzen, bei denen sich die angegebene Geometrie die Geometrie im Attribut kreuzt.
+
+
+
