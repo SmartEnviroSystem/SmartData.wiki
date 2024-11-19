@@ -878,7 +878,7 @@ Filter-Parameter:
 |Radius            |Radius in dem gesucht werden soll in Meter | 1000               |
 
 1. Anfrage unter Angabe des sir-Filters
-2. Antwort mit den Datensätzen, bei denen sich der wert der angegebenen geometrischen Spalte innerhalb des angegebenen Radius um den angegebenen Punkt befindet.
+2. Antwort mit den Datensätzen, bei denen sich der Wert der angegebenen geometrischen Spalte innerhalb des angegebenen Radius um den angegebenen Punkt befindet.
 
 Beispiel:
 ```
@@ -889,3 +889,18 @@ fetch('localhost:8080/SmartData/smartdata/records/tbl_location?storage=smartmoni
     }
   });
 ```
+
+## Funktion 53: Geometrie: Beinhaltet-Filter
+
+Es werden Datensätze abgefragt, bei denen das angegebene geometrische Datum innerhalb des geometrischen Wertes liegt.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sco                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des sco-Filters
+2. Antwort mit den Datensätzen, bei denen sich die angegebene Geometrie innerhalb der Geometrie des Datensatzes befindet.
+
