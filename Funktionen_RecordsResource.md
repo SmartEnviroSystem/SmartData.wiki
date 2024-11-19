@@ -919,5 +919,17 @@ Filter-Parameter:
 1. Anfrage unter Angabe des scr-Filters
 2. Antwort mit den Datensätzen, bei denen sich die angegebene Geometrie die Geometrie im Attribut kreuzt.
 
+## Funktion 55: Geometrie: Disjoint-Filter
 
+Es werden Datensätze abgefragt, bei denen die Geometrien im Datensatz nicht in der angegeben Geometrie befinden.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sdi                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des sdi-Filters
+2. Antwort mit den Datensätzen, deren Geometrie sich nicht innerhalb der angegebenen Geometrie befinden.
 
