@@ -946,3 +946,17 @@ Filter-Parameter:
 
 1. Anfrage unter Angabe des seq-Filters
 2. Antwort mit den Datensätzen, bei denen die Geometrie identisch ist mit der angegegebenen.
+
+## Funktion 57: Geometrie: Überlappend-Filter
+
+Es werden Datensätze abgefragt, bei denen die Geometrie im Datensatz und die gegebene Geometrie mindestens einen gemeinsamen Punkt haben.
+
+Filter-Parameter:
+|Bezeichnung|Beschreibung|Wert im Beispiel|
+|-----------|------------|----------------|
+|Geometrie-Attribut|Attribut in dem gefiltert werden soll      | coordinates        |
+|Filter-Name       |Name des Filters                           | sin                |
+|Geometrie         |Ein geometrisches Objekt (als WKT)         |                    |
+
+1. Anfrage unter Angabe des sin-Filters
+2. Antwort mit den Datensätzen, bei denen die Geometrie identisch ist mit der angegegebenen.
