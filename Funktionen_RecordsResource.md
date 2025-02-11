@@ -1041,3 +1041,10 @@ Filter-Parameter:
 
 1. Anfrage unter Angabe des swi-Filters
 2. Antwort mit den Datensätzen, deren Geometrie sich innerhalb der gegebenen befindet.
+
+## Funktion 64: Zählen der vorhandenen Datensätze
+
+Es wird die Anzahl der vorhandenen Datensätze abgefragt. Dabei werden die Filter berücksichtigt.
+
+1. Anfrage unter Angabe des Attributes "countonly" mit Wert "true"
+2. Antwort mit einem Datensatz mit attribut "count" in dem die Anzahl der vorhandenen Datensätze steht.
