@@ -1048,3 +1048,12 @@ Es wird die Anzahl der vorhandenen Datensätze abgefragt. Dabei werden die Filte
 
 1. Anfrage unter Angabe des Attributes "countonly" mit Wert "true"
 2. Antwort mit einem Datensatz mit attribut "count" in dem die Anzahl der vorhandenen Datensätze steht.
+
+## Funktion 65: Abrufen der vorkommenden Werte eines Attributs aus einer Collection
+
+Es wird jeder vorkommende Wert eines Attributs genau einmal angezeigt. Dazu wird als "avail_sets" die Anzahl der vorhandenen Datensätze mit diesem Wert angegeben.
+
+**Beispiel:**
+
+https://www.test.de/SmartData/smartdata/records/mycollection?storage=mystorage&unique=myattribute
+Aus der Collection "mycollection" werden alle Werte die im Attribut "myattribute" vorkommen einmalig abgerufen.
