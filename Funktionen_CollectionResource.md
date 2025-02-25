@@ -113,3 +113,13 @@ Beispiel Antwort:
 
 Ausnahmen:
 1. Existiert die zu referenzierende Collection nicht, wird mit Status 500 geantwortet
+
+## Funktion 11: Abfragen aller Referenzen zu und von einer Collection
+
+Fragt die Referenzen von und zu einer Collection ab und listet sie auf.
+
+Beispiel:
+https://scl.fh-bielefeld.de/SmartDataAirquality/smartdata/collection/tbl_observedobject/references?storage=smartmonitoring
+
+Antwort:
+`{"references": [{"from_storage" : "smartmonitoring", "from_collection" : "schemes_visuals", "from_attr" : "observedobject_id", "to_storage" : "smartmonitoring", "to_collection" : "tbl_observedobject", "to_attr" : "id"}, {"from_storage" : "smartmonitoring", "from_collection" : "schemes_activity", "from_attr" : "observedobject_id", "to_storage" : "smartmonitoring", "to_collection" : "tbl_observedobject", "to_attr" : "id"}, {"from_storage" : "smartmonitoring", "from_collection" : "tbl_location_join_oo", "from_attr" : "oo_id", "to_storage" : "smartmonitoring", "to_collection" : "tbl_observedobject", "to_attr" : "id"}, {"from_storage" : "smartmonitoring", "from_collection" : "tbl_observedobject", "from_attr" : "parent_id", "to_storage" : "smartmonitoring", "to_collection" : "tbl_observedobject", "to_attr" : "id"}],"name": "tbl_observedobject","storage": "smartmonitoring"}`
