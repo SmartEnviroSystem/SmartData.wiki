@@ -89,7 +89,7 @@ Ausnahmen:
 Es werden dieselben Ausnahmen angewendet, wie beim Abfragen von Collections ohne Fremdschlüssel
 
 Beispiel Antwort:
-`{
+```{
   "name": "tbl_file_join_oo",
   "attributes": [
     {
@@ -104,7 +104,9 @@ Beispiel Antwort:
       "refName": "tbl_file_join_oo_fk",
       "refStorage": "smartmonitoring",
       "refOnUpdate": "CASCADE"
-    },`
+    },
+    ...
+```
 
 ## Funktion 10: Eine Collection mit Fremdschlüsseln anlegen
 
@@ -122,7 +124,7 @@ Beispiel:
 https://scl.fh-bielefeld.de/SmartDataAirquality/smartdata/collection/tbl_observedobject/references?storage=smartmonitoring
 
 Antwort:
-`
+```
 {"references": [
     {
        "from_storage" : "smartmonitoring",
@@ -156,4 +158,5 @@ Antwort:
   ],
   "name": "tbl_observedobject",
   "storage": "smartmonitoring"
-}`
+}
+```
