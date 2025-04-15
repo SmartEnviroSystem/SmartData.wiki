@@ -11,8 +11,8 @@
 
 1. Datenbank anlegen
    1. Datenbanknutzer anlegen (Sichern Sie jede Datenbank mit einem eigenen Benutzer und Passwort. SmartData akzeptiert keine default und root Datenbanknutzer)
-   2. Datenbank und Schema auf dem DB-Server anlegen
-   3. Tabellen anlegen
+   2. Datenbank und Schema auf dem DB-Server anlegen. Datenbank und Schema müssen dem zuvor angelegten Benutzer gehören.
+   3. Tabellen anlegen. Der zuvor angelegte Benutzer muss Zugriffsrechte auf die neuen Tabellen bekommen.
 2. Anlegen eines Connection-Pools im Payara
    1. Der postgres jdbc Treiber muss im Payara installiert sein
    2. Payara Admin-Oberfläche öffnen (http://localhost:4848)
