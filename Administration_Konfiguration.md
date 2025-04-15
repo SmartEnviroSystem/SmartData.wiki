@@ -16,6 +16,8 @@ Die Konfigurationsdatei muss im config-Verzeichnis der Payara-Domäne liegen (z.
 
 ## Beispiel Konfigurationsdatei
 
-`postgres.jndi = jdbc/SmartDataEnvironmental`
-`defaultstorage=public`
-`debugmode=false`
+```
+postgres.jndi = jdbc/SmartDataEnvironmental
+defaultstorage=public
+debugmode=false
+```
