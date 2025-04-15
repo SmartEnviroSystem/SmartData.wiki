@@ -14,4 +14,8 @@ Die Konfigurationsdatei muss im config-Verzeichnis der Payara-Domäne liegen (z.
 | smartuser.apptoken | Token für die App, um die Überprüfungsberechtigung zu bekommen              |
 | debugmode          | Aktiviert den debug-Modus mit erweiterten Konsolenausgaben                  |
 
+## Beispiel Konfigurationsdatei
 
+`postgres.jndi = jdbc/SmartDataEnvironmental`
+`defaultstorage=public`
+`debugmode=false`
