@@ -10,7 +10,7 @@
 ## Einfache Installation
 
 1. Datenbank anlegen
-   1. Datenbanknutzer anlegen (Sichern Sie jede Datenbank mit einem eigenen Benutzer und Passwort)
+   1. Datenbanknutzer anlegen (Sichern Sie jede Datenbank mit einem eigenen Benutzer und Passwort. SmartData akzeptiert keine default und root Datenbanknutzer)
    2. Datenbank und Schema auf dem DB-Server anlegen
    3. Tabellen anlegen
 2. Anlegen eines Connection-Pools im Payara
@@ -31,6 +31,16 @@
    2. Prüfen Sie über http://localhost:8080/SmartData die Verfügbarkeit, unter dem Abschnitt "Tabellen" sehen Sie, welche Tabellen die API erkennt.
 5. Konfiguration (optional)
    1. Erstellen Sie eine [Konfigurationsdatei](Administration_konfiguration) für weitere Optionen.
+
+## Problembehebung
+
+### Ich kann eine oder mehrere Tabellen nicht über die API abfragen
+
+Prüfe, ob die Tabellen die erforderlichen Berechtigungen haben. Der Datenbankbenutzer, der in der JDBC Resource eingestellt ist, muss Zugriffsrechte auf die Tabellen und ggf. übergeordnete Elemente wie Schemata besitzen.
+
+### Ich habe ein Problem, dass hier nicht aufgeführt ist
+
+Schreibe eine Mail an florian.fehring@hsbi.de, um weitere Hilfe zu bekommen.
 
 ## Installation zusätzlicher Instanzen
 
