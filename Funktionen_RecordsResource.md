@@ -527,6 +527,9 @@ Ausnahmen:
    * **testINFilterNotFound()**
    * Es wird mit Status 200 OK und einer leeren Liste geantwortet
 
+Example: http://localhost:8080/SmartData/smartdata/records/my_table?storage=smartmonitoring&filter=my_column_id,in,1,2,3,4,5
+Gets all datasets where "my_column_id" contains the values 1,2,3,4 or 5.
+
 ## Funktion 32: Filter: Werte, die nicht in einer Liste mit bestimmten Werten vorhanden sind (NIN-Filter)
 
 1. Es werden Datensätze abgefragt, bei denen ein Attribut nicht in einer Liste von bestimmten Werten vorhanden ist
