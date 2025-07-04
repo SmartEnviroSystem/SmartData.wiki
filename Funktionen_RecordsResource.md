@@ -1058,5 +1058,16 @@ Es wird jeder vorkommende Wert eines Attributs genau einmal angezeigt. Dazu wird
 
 **Beispiel:**
 
-https://www.test.de/SmartData/smartdata/records/mycollection?storage=mystorage&unique=myattribute
+http://localhost:8080/SmartData/smartdata/records/mycollection?storage=mystorage&unique=myattribute
 Aus der Collection "mycollection" werden alle Werte die im Attribut "myattribute" vorkommen einmalig abgerufen.
+
+## Function 66: Use multiple filters
+
+Multiple filters will be applied to requested data.
+
+* Add multiplte filter parameters into URL
+* Datasets will fullfill every filter (all AND-combined)
+
+**Example:**
+http://localhost:8080/SmartData/smartdata/records/mycollection?storage=mystorage&filter=my_first_attr,eq,20&filter=my_first_attr,in,1,2,3,4
+
