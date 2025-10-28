@@ -51,6 +51,8 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
     - [Joins](Funktionen_Joins)
        - Abruf von Datensätzen mit den verknüpften Datensätzen einer 1:n verbundenen Tabelle
        - Abruf von Datensätzen aus einer über eine Verbindungtabelle (m:n) verbundenen Tabelle 
+- Webhooks
+    - [Request Mirroring](Functions_Webhooks_RequestMirroring)
 
 Die vollständige Dokumentation der REST-Schnittstellen finden Sie nach Start des Servers unter: http://localhost:8080/swagger/
 
