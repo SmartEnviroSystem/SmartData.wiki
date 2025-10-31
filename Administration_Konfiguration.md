@@ -21,3 +21,7 @@ postgres.jndi = jdbc/SmartDataEnvironmental
 defaultstorage=public
 debugmode=false
 ```
+
+## Request mirroring
+
+SmartData supports request mirroring. This allows you to mirror any incoming request to another REST API. This is configured over the configuration file. See for [Request Mirroring](Functions_Webhooks_RequestMirroring) more details.
