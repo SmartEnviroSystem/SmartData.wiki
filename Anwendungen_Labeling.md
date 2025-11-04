@@ -73,7 +73,19 @@ POST http://localhost:8080/SmartDataTest/smartdata/records/label_observedobject?
 ## Nutzung: SWAC
 
 ### Label anzeigen
+Show labels for an observedobject by useing a join of label_observedobject with label_labels.
 
+Useing a single request join:
+```
+<div id="labels_head" swa="Present FROM label_observedobject WHERE join=label_labels AND filter=set_id,eq,{{id}}">
+  <span class="swac_repeatForSet">
+       <span class="uk-label">{label_id.name}</span>
+  </span>
+</div>
+```
+
+
+Alternative way:
 ```
 <div id="labels_head" swa="Present FROM label_observedobject WHERE filter=set_id,eq,{{id}}">
   <span class="swac_repeatForSet">
