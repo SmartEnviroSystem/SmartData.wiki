@@ -50,7 +50,9 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
            - Datensätze bei denen ein Attribut einen Wert größer, kleiner, ungleich, ...
     - [Joins](Funktionen_Joins)
        - Abruf von Datensätzen mit den verknüpften Datensätzen einer 1:n verbundenen Tabelle
-       - Abruf von Datensätzen aus einer über eine Verbindungtabelle (m:n) verbundenen Tabelle 
+       - Abruf von Datensätzen aus einer über eine Verbindungtabelle (m:n) verbundenen Tabelle
+- [Proxy](Functions_Proxy)
+    - Abfrage von Daten anderer Server
 - Webhooks
     - [Request Mirroring](Functions_Webhooks_RequestMirroring)
 
