@@ -18,7 +18,11 @@ Mirror targets follow the sheme:
 APIPATH_COLLECTIONNAME_STORAGENAME_REQUESTMETHODNAME_url=TARGET_URL
 
 **Example:**
+
 `RECORDS_NGI_RESTUTILS_SMARTMONITORING_POST_url=http://localhost:8080/MyRestAPI/`
 
-Mirror targets allow useage of regular expressions. Example to mirror requests containing a datasetid after table name:
+Mirror targets allow useage of regular expressions. 
+
+Example to mirror requests containing a datasetid after table name:
+
 `RECORDS_NGI_RESTUTILS_[0-9]+_SMARTMONITORING_GET_url=http://localhost:8080/MyRestAPI/`
