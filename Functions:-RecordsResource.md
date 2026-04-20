@@ -14,6 +14,7 @@ The records resource contains all APIs for handling datasets. For better overvie
    * [Filter Datesets with spatial data](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Filter:-Filter-spatial-data)
    * [Filter Datasets with NEO filters](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Filter:-NEO-Filter)
 * [Delete Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Delete)
+* [Simple Dataset statistics](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Simple-dataset-statistics)
 
 All APIs are also available for live tryout on an installed SmartData instance useing:
 * Swagger: http://localhost:8080/swagger
