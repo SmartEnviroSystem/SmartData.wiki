@@ -44,57 +44,8 @@ In dieser Dokumentation sind die Funktionen mit den zugehörigen Schnittstellen 
     * Der Datensatz wird korrekt ausgeleifert
     * Es wird mit Status 200 OK geantwortet
 
-## Funktion 39: Anlegen eines Datensatzes mit GeoDaten
 
-1. Es können GeoDaten als WKT übergeben werden und diese werden in einem Geometry-Attribut gespeichert.
-    * **testCreateGeoSetsSimple()**
-    * Die GeoDaten müssen im WKT angegeben werden
-    * Der Datensatz wird abgespeichert
-    * Es wird mit Status 201 CREATED geantwortet
 
-## Funktion 40: Abrufen eines Datensatzes mit GeoDaten
-
-1. Es können GeoDaten abgerufen werden, diese werden als WKT String ausgeliefert.
-    * **testGetGeoSetsSimple()**
-    * Die GeoDaten werden als WKT String ausgeliefert
-    * Der Datensatz wird korrekt ausgeleifert
-    * Es wird mit Status 200 OK geantwortet
-
-## Funktion 41: Anlegen eines Datensatzes mit Geojson
-
-1. Es können Daten als geojson übergeben werden
-    * **testCreateGeoSetsSimple()**
-    * Die Daten werden in normalen Spalten entsprechend ihres Typs gespeichert
-    * Der Datensatz wird abgespeichert
-    * Es wird mit Status 201 CREATED geantwortet
-
-## Funktion 42: Abrufen eines Datensatzes als Geojson
-
-1. Es können Datensätze als geojson abgerufen werden.
-    * **testGetGeoSetsGeoJson()**
-    * Daten in Geospalten werden entsprechend umgewandelt
-    * Der Datensatz wird korrekt ausgeleifert
-    * Es wird mit Status 200 OK geantwortet
-
-## Funktion 43: Transformation des Referenzsystems von Geodaten
-
-1. Es können Geodaten transformiert abgerufen werden.
-    * **testGetGeoSets2DTransform()**
-    * **testGetGeoSets§DTransform()**
-    * Die GeoDaten werden als geojson ausgeliefert
-    * Der Datensatz wird korrekt ausgeleifert
-    * Es wird mit Status 200 OK geantwortet
-
-## Funktion 44: Transformation der Geodaten in lat/lon Attribute
-
-1. Es können Geodaten transformiert abgerufen werden.
-    * **testGetGeoSetsLatLonTransform()**
-    * Die Geokoordinaten werden als [Spaltenname]_lon und [Spaltenname]_lat ausgeliefert
-    * Der Datensatz wird korrekt ausgeleifert
-    * Es wird mit Status 200 OK geantwortet
-
-Beispiel-Anfrage:
-`http://localhost:8080/SmartDataAirquality/smartdata/records/airquality_a1?storage=smartmonitoring&geotransform=latlon`
 
 ## Funktion 45: Abfrage von Datensätzen inkl. des Datensatzes eines verbundenen Tabelle
 
