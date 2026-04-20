@@ -5,6 +5,7 @@ The records resource contains all APIs for handling datasets. For better overvie
 * [Create Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Create)
    * [Create Datasets with spatial data](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Create:-Spatial-Datasets)
    * [Create Datasets with special datatypes](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Create-special-data-types)
+   * [Copy Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Create:-Copy-Datasets)
 * [Modifiy Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Modify)
 * [Get Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Get)
    * [Get Datasets with spatial data](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Get-spatial-data)
