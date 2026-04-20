@@ -4,7 +4,7 @@ The records resource contains all APIs for handling datasets. For better overvie
 
 * [Create Datasets functions](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Create)
 * [Modifiy Datasets functions](Functions: RecordsResource: Modify)
-* [Get Datasets functions](Functions: RecordsResource: Get)
+* [Get Datasets functions](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Get)
 * [Get spatial Datesets functions](Functions: RecordsResource: Get spatial)
 * [Delete Datasets functions](Functions: RecordsResource: Delete)
 * [Test](Test A)
