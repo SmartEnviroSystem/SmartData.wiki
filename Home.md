@@ -22,9 +22,8 @@ Die SmartData Software dient als REST-Interface für den Datenbankzugriff innerh
 
 - [Allgemeine Anleitung](API-Nutzung_Allgemeine_Anleitung)
 
-### Funktionen
+### Functions
 
-- [Funktionsübersicht](Funktionen_Übersicht)
 - [StorageResource](Funktionen_StorageResource) (Dateindatei- / Datenbank-verwaltung)
     - Storage (Datenbank(mongodb) / Datenbankschema(postgres)) anlegen
     - Storge löschen
