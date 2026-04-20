@@ -14,6 +14,7 @@ The records resource contains all APIs for handling datasets. For better overvie
 * [Filter Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Filter)
    * [Filter Datesets with spatial data](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Filter:-Filter-spatial-data)
    * [Filter Datasets with NEO filters](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Filter:-NEO-Filter)
+* [Dataset joins](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Joins)
 * [Delete Datasets](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Delete)
 * [Simple Dataset statistics](https://github.com/SmartEnviroSystem/SmartData/wiki/Functions:-RecordsResource:-Simple-dataset-statistics)
 
