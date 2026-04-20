@@ -1,6 +1,18 @@
 #RecordsResource: Datasets filter APIs
 
 
+## Function 66: Use multiple filters
+
+Multiple filters will be applied to requested data.
+
+* Add multiplte filter parameters into URL
+* Datasets will fullfill every filter (all AND-combined)
+
+**Example:**
+http://localhost:8080/SmartData/smartdata/records/mycollection?storage=mystorage&filter=my_first_attr,eq,20&filter=my_first_attr,in,1,2,3,4
+
+
+
 ## Funktion 13: Filter: Werte auf Gleichheit prüfen (EQ-Filter)
 
 1. Es werden Datensätze abgefragt, bei denen ein Attribut einen bestimmten Wert besitzt
