@@ -1,20 +1,47 @@
-## Funktion 1: Anlegen einer Collection
+Here you find documentation for working with collections. Collections are spaces in database that contain records (datasets).
+Postgres: collection = table
 
-1. Es wird ein Storage angelegt
+
+## Function 1: Create a Collection
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=smartmonitoring`
+
+Method: POST
+
+Body: JSON with attribute definition (see examples)
+
+1. Send POST request with attribute definitions
+   * Creates the collection. Identity attribute "id" is automatically added.
+   * Response state: 201 CREATED
+
+A attribute definition consists of the following informations:
+| Name | Description | Possible Values | Default value | Optional |
+|------|-------------|-----------------|---------------|----------|
+|isIdentity | If that attribute is an identity attribute | true / false | false | yes |
+|isAutoIncrement| If that attribute has auto incremention values | true / false | false | yes |
+|isNullable     | It attribute can be null | true / false | true | yes |
+|name           | attributes name | all chars | - | false |
+|type           | attributes datatype | all supported by underlying db | - | false |
+
+Common types: bigserial, timestamp, float8, int8, varchar, bool
+
+Common attributes:
+  * id (Id attributes default name for id based functions)
+  * ts (Timestamp values default name used for time based functions)
+
+Testcases:
    * **testCreateCollection()**
-   * Die Collection wird angelegt, es wird automatisch eine identity-Spalte mit dem Namen id hinzugefügt
-   * Es wird mit Status 201 CREATED geantwortet
 
-Ausnahmen:
-1. Es soll eine Collection angelegt werden, die bereits existiert
+Exceptions:
+1. Try to create a collection that allready exists
+   * Response state: NOT_MODIFIED 
    * **testCreateCollectionAllreadyExists()**
-   * Es wird mit Status NOT_MODIFIED geantwortet
-2. In den Eigenschaften der Collection wird eine identity-Spalte mit autoinkrement angegeben
+2. A autoincrementing attribut is given with the definition
+   * Collection will be created with autoincrementation attribute
    * **testCreateCollectionGivingAutoId()**
-   * Es wird die Collection mit der identity-Spalte und autoinkrement angelegt
-4. In den Eigenschaften der Collection wird eine identity-Spalte ohne autoinkrement angegeben
+3. A non autoincrementing attribut is given with the definition
+   * Collection will be created with non autoincrementation attribute
    * **testCreateCollectionGivingId()**
-   * Es wird die Collection mit der identity-Spalte angelegt
 
 ## Funktion 2: Abfragen der Attribute einer Collection
 
