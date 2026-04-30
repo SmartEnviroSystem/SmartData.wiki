@@ -66,7 +66,7 @@ A attribute definition can use the following informations additionaly to the bas
 Geometry types are database depending.
 postgres: You can use every geometry type that is supported by postgis.
 
-## Function 3: Getting request attributes
+## Function 3: Getting collections attributes
 
 URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=teststorage`
 
@@ -79,11 +79,6 @@ Method: GET
 
 The returned JSON can be used to create a new table with the same attributes.
 
-In case of geometries response has always type "geometry" with additional informations:
-- subtype: POINT, POINTZ, ...
-- dimension: 2,3 (2D/3D)
-- srid: A number identifying the coordinate system
-
 Testcases:
    * **testGetAttributes()**
 
@@ -95,45 +90,123 @@ Exceptions:
    * Response with error message
    * Response state: 404 NOT FOUND
    * **testGetAttributesNoExSchema()**
-   
 
+## Function 4: Get attributes with geoinformation from collection
 
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_geometries?storage=teststorage`
 
-## Funktion 3: Abfragen der Geo-Attribute einer Collection
+Method: GET
 
-1. Es wird eine Liste der verfügbaren Geo-Attribute mit ihren Eigenschaften ausgegeben
+1. Sending GET request
+   * Respons with an list of attributes and their definition (JSON) including advanced info about geometry columns
+   * Response state: 200 OK
+
+In this case attributes have always type "geometry" with additional informations:
+- subtype: POINT, POINTZ, ...
+- dimension: 2,3 (2D/3D)
+- srid: A number identifying the coordinate system
+
+Testcase:
    * **testGetGeoAttributes()**
 
-Ausnahmen:
-1. Es gibt keine Attribute in der Collection
-   * Es wird mit Status OK und einer leeren Liste geantwortet
+Exceptions:
+1. There are no attributes in the collection
+   * Response with an empty list
+   * Response state: 200 OK
+2. The collection or storage used does not exist
+   * Response with error message
+   * Response state: 404 NOT FOUND
+   * **testGetAttributesNoExSchema()**
 
-## Funktion 4: Ein neues Attribut hinzufügen
+## Function 5: Add a new attribute
 
-1. Es werden neue Attribute zur Collection hinzugefügt
+URL:  `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts/addAttributes?storage=teststorage`
+
+Method: PUT
+
+Body: New attribut(s) definition in array
+
+1. Sending PUT request
+   * New attributes are added
+   * Response state: 201 CREATED
+
+Testcases:
    * **testAddAttributes()**
 
-Ausnahmen:
-1. Das Attribut kann nicht angelegt werden wegen ungültiger Eigenschaften
-   * Es wird mit Status PRECONDITION_FAILED geantwortet
+Exceptions:
+1. New attribute has invalid definition:
+   * Response with error message
+   * Response state: PRECONDITION_FAILED
+2. One on the new attributes allready exists
+   * Response with error message
+   * Response state: CONFLICT
 
-## Funktion 5: Ein neues Geo-Attribut hinzufügen
+## Function 6: Add a new Geo-Attribut
 
-1. Es werden neue Geo-Attribute zur Collection hinzugefügt
+URL:  `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts/addAttributes?storage=teststorage`
+
+Method: PUT
+
+Body: New attribut(s) definition in array
+
+1. Sending PUT request
+   * New attributes are added
+   * Response state: 201 CREATED
+
+Testcase:
    * **testAddGeoAttributes()**
 
-Ausnahmen:
-1. Das Attribut kann nicht angelegt werden wegen ungültiger Eigenschaften
-   * Es wird mit Status PRECONDITION_FAILED geantwortet
+Exceptions:
+1. New attribute has invalid definition:
+   * Response with error message
+   * Response state: PRECONDITION_FAILED
+2. One on the new attributes allready exists
+   * Response with error message
+   * Response state: CONFLICT
 
-## Funktion 6: Bei einem Geo-Attribut die SRID ändern
 
-1. Es werden neue Geo-Attribute zur Collection hinzugefügt
+## Function 7: Change attribute
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts/changeAttribute?storage=teststorage`
+
+Method: PUT
+
+Body: Changed column definition
+
+1. Sending PUT request
+   * Attribute changes it's type, length, defaultValue or any other information
+   * Response state: 200 OK
+
+Exceptions:
+1. New information is invalid definition:
+   * Response with error message
+   * Response state: PRECONDITION_FAILED
+
+
+## Function 8: Change SRID of an Geo-Attribute
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_geometries/changeAttribute?storage=teststorage`
+
+Method: PUT
+
+Body: Changed column definition
+
+1. Sending PUT request
+   * Attribute changes its SRID, existing coordinates are converted
+   * Response state: 200 OK
+
+Testcases:
    * **testChangeSRID()**
 
-Ausnahmen:
-1. Das Attribut kann nicht angelegt werden wegen ungültiger Eigenschaften
-   * Es wird mit Status PRECONDITION_FAILED geantwortet
+Exceptions:
+1. New srid is invalid definition:
+   * Response with error message
+   * Response state: PRECONDITION_FAILED
+
+
+
+
+
 
 ## Funktion 7: Definition einer Collection kopieren
 
