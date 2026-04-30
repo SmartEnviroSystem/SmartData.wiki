@@ -332,3 +332,9 @@ Example response:
   "storage": "smartmonitoring"
 }
 ```
+
+## Function 14: Delete a collection
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=teststorage`
+
+Method: DELETE
