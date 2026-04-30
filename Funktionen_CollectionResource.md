@@ -4,7 +4,7 @@ Postgres: collection = table
 
 ## Function 1: Create a Collection
 
-URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=smartmonitoring`
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=teststorage`
 
 Method: POST
 
@@ -20,8 +20,9 @@ A attribute definition consists of the following informations:
 |isIdentity | If that attribute is an identity attribute | true / false | false | yes |
 |isAutoIncrement| If that attribute has auto incremention values | true / false | false | yes |
 |isNullable     | It attribute can be null | true / false | true | yes |
-|name           | attributes name | all chars | - | false |
-|type           | attributes datatype | all supported by underlying db | - | false |
+|name           | attributes name | all chars | - | no |
+|type           | attributes datatype | all supported by underlying db | - | no |
+|defaultValue   | default value for atribute | every matching to datatype | yes | yes |
 
 Common types: bigserial, timestamp, float8, int8, varchar, bool
 
@@ -47,7 +48,7 @@ Exceptions:
 
 This is only supported on systems with geospatial ability.
 
-URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=smartmonitoring`
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=teststorage`
 
 Method: POST
 
@@ -65,23 +66,38 @@ A attribute definition can use the following informations additionaly to the bas
 Geometry types are database depending.
 postgres: You can use every geometry type that is supported by postgis.
 
+## Function 3: Getting request attributes
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=teststorage`
+
+Method: GET
 
 
+1. Sending GET request
+   * Respons with an list of attributes and their definition (JSON)
+   * Response state: 200 OK
 
+The returned JSON can be used to create a new table with the same attributes.
 
-## Funktion 2: Abfragen der Attribute einer Collection
+In case of geometries response has always type "geometry" with additional informations:
+- subtype: POINT, POINTZ, ...
+- dimension: 2,3 (2D/3D)
+- srid: A number identifying the coordinate system
 
-1. Es wird eine Liste der verfügbaren Attribute mit ihren Eigenschaften ausgegeben
+Testcases:
    * **testGetAttributes()**
 
-Ausnahmen:
-1. Es gibt keine Attribute in der Collection
-   * Es wird mit Status OK und einer leeren Liste geantwortet
-2. Es gibt die angegebene Collection / den Storage nicht
+Exceptions:
+1. There are no attributes in the collection
+   * Response with an empty list
+   * Response state: 200 OK
+2. The collection or storage used does not exist
+   * Response with error message
+   * Response state: 404 NOT FOUND
    * **testGetAttributesNoExSchema()**
-   * Es wird mit Status 404 NOT FOUND und einer entsprechenden Meldung geantwortet
+   
 
-Beispiel: `http://localhost:8080/SmartDataTest/smartdata/collection/tbl_card?storage=smartmonitoring`
+
 
 ## Funktion 3: Abfragen der Geo-Attribute einer Collection
 
