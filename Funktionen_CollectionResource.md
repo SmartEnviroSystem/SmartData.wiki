@@ -216,15 +216,49 @@ Body: JSON array with one object for each deleteable attribut with it's name.
    * Attributes are removed from collection
    * Response state: 200 OK
 
-## Funktion 7: Definition einer Collection kopieren
+## Function 10: Copy a collection
 
-1. Es wird über die CollectionRessource.getAttributes() die Definition einer Collection abgerufen. Diese wird dann an ein anderen Storage / Collection geschickt, um die Collection dort ebenfalls zu erzeugen.
+Use function 3 and function 1 for this. This works even over different storages and different SmartData instances.
+
+1. Get the collection definition via GET /collection/TABLE_NAME
+2. Send the recived Json via POST /collection/TABLE_NAME
+
+You can change the storage and collection name within url and json.
+
+Testcase:
     * **testGetAttributesAndCreateTable()**
-    * Die Collection wird mit den entsprechenden Eigenschaften im neuen Storage unter dem neuen Collection-Namen angelegt
-    * Es wird mit Status 201 CREATED geantwortet
+
+## Function 11: Create a collection with forign keys
+
+URL:
+
+Method: POST
+
+Body: Attribute definitions with forign key attributes
+
+Additional attributes for references:
+| Name | Description | Possible Values | Default value | Optional |
+|------|-------------|-----------------|---------------|----------|
+|refCollection | Referenced collections name | any collection name | - | false |
+|refAttribute | Referenced attributes name | any attribute name | - | false |
+|refName | References name | varchar | db-system generated | true |
+|refStorage | Referenced storage name | any storage name | - | true |
+|refOnDelete | CASCADE | - | true |
+|refOnUpdate | CASCADE | - | true |
+
+1. Send POST request
+   * Collection is created with refernces
+
+Exception:
+1. Referenced attribute / collection / storage does not exists.
+  * Error message
+  * Response state: 500 INTERNAL SERVER ERROR (subject to change)
 
 
-## Funktion 9: Abfragen der Fremdschlüssel einer Collection
+
+
+
+## Function 12: Abfragen der Fremdschlüssel einer Collection
 
 1. Es sollen die Fremdschlüssel einer Collection aufgelistet werden
     * Es muss eine Collection, die Fremdschlüssel kennt abgefragt werden
@@ -253,15 +287,8 @@ Beispiel Antwort:
     ...
 ```
 
-## Funktion 10: Eine Collection mit Fremdschlüsseln anlegen
 
-1. Es soll eine neue Collection inkl. Fremdschlüsseln angelegt werden
-   * Das Definitions-JSON muss die Angaben refCollection und refAttribute enthalten. Mit refName, refStorage, refOnDelete und refOnUpdate können weitere Eigenschaften gesetzt werden
-
-Ausnahmen:
-1. Existiert die zu referenzierende Collection nicht, wird mit Status 500 geantwortet
-
-## Funktion 11: Abfragen aller Referenzen zu und von einer Collection
+## Function 13: Abfragen aller Referenzen zu und von einer Collection
 
 Fragt die Referenzen von und zu einer Collection ab und listet sie auf.
 
