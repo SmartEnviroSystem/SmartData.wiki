@@ -43,6 +43,32 @@ Exceptions:
    * Collection will be created with non autoincrementation attribute
    * **testCreateCollectionGivingId()**
 
+## Function 2: Create a Collection with geo information
+
+This is only supported on systems with geospatial ability.
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts?storage=smartmonitoring`
+
+Method: POST
+
+Body: JSON with attribute definition (see examples)
+
+1. Send POST request with attribute definitions
+   * Creates the collection with given geometry attributes
+   * Response state: 201 CREATED
+
+A attribute definition can use the following informations additionaly to the base informations:
+| Name | Description | Possible Values | Default value | Optional |
+|------|-------------|-----------------|---------------|----------|
+|type           | attributes datatype | geometry(Point,4326), geometry(PointZ,4326) | - | false |
+
+Geometry types are database depending.
+postgres: You can use every geometry type that is supported by postgis.
+
+
+
+
+
 ## Funktion 2: Abfragen der Attribute einer Collection
 
 1. Es wird eine Liste der verfügbaren Attribute mit ihren Eigenschaften ausgegeben
