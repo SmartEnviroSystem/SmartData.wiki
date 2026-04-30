@@ -204,9 +204,17 @@ Exceptions:
    * Response state: PRECONDITION_FAILED
 
 
+## Function 9: Delete an attribute
 
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_geometries/changeAttribute?storage=teststorage`
 
+Method: PUT
 
+Body: JSON array with one object for each deleteable attribut with it's name.
+
+1. Sending PUT request
+   * Attributes are removed from collection
+   * Response state: 200 OK
 
 ## Funktion 7: Definition einer Collection kopieren
 
@@ -215,11 +223,6 @@ Exceptions:
     * Die Collection wird mit den entsprechenden Eigenschaften im neuen Storage unter dem neuen Collection-Namen angelegt
     * Es wird mit Status 201 CREATED geantwortet
 
-## Funktion 8: Attribute löschen
-
-1. Es wird über die CollectionResource.delAttributes() eine Liste von Attributen übergeben, die gelöscht werden sollen.
-    * Die Attribute werden aus der Collection gelöscht
-    * Es wird mit Status 200 OK geantwortet
 
 ## Funktion 9: Abfragen der Fremdschlüssel einer Collection
 
