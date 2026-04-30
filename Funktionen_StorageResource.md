@@ -1,28 +1,77 @@
-## Funktion 1: Anlegen eines Storages
+Here you find the storage functions. A storage is an organisation area inside the data structure.
+postgres: storage = schema
 
-1. Es wird ein Storage angelegt
+## Function 1: Create a Storage
+
+URL:    `{{base_url}}/{{smartdata}}/smartdata/storage/create?name=teststorage`
+
+Method: POST
+
+Body: None
+
+1. Sending POST CreateStorage Request
+   * Storage created
+   * Response with State 201 CREATED
+
+Testcases:
    * **testCreateStorage()**
    * **testCreateSecondStorage()**
-   * Der Storge wird angelegt
-   * Es wird mit Status 201 CREATED geantwortet
 
-Ausnahmen:
-1. Es soll ein Storage angelegt werden, der bereits existiert
-   * **testCreateStorageAllreadyExists()**
-   * Es wird mit Status NOT_MODIFIED geantwortet
+Exceptions:
+1. A storage should be created that allready exists
+   * Response with State NOT_MODIFIED
 
-## Funktion 2: Abfragen der Collections eines Storages
+Testcases:
+* **testCreateStorageAllreadyExists()**
 
-1. Es wird eine Liste der verfügbaren Collections im Storage angezeigt
+## Function 2: Get Storages abilities
+
+URL: `{{base_url}}/{{smartdata}}/smartdata/storage/getAbilities?name=teststorage`
+
+Method: GET
+
+1. Sending GET request
+  * Returns a list of abilities with names and versions.
+  * Response state: 200 OK
+
+Testcases:
+   * **testGetAbilities()**
+
+Exceptions:
+1. Storage does not have abilities
+   * Responds with an empty list
+   * Response state: 200 OK
+
+## Function 3: Get all collections of a storage
+
+URL:  `{{base_url}}/{{smartdata}}/smartdata/storage/getCollections?name=teststorage`
+
+Method: GET
+
+1. Sending GET request
+  * All available Collections in Storage are listed (JSON)
+  * Response state: 200 OK
+
+Testcases:
    * **testGetCollections()**
 
-Ausnahmen:
-1. Es gibt keine Collections im Storage
+Exceptions:
+1. There are no Collections in Storage
+   * Resulting list is empty (JSON)
+   * Response state: 200 OK
+
+Testcases:
    * **testGetCollectionsNoOne()**
-   * Es wird mit Status OK und einer leeren Liste geantwortet
+
+## Function 4: Abfragen der Collections, mit Ausschluss
+
+1. Es wird eine Liste aller Collections im angegebenen Storage zurückgegeben. Dabei werden Collections, die im Parameter "exclude" angegeben wurden, ignoriert.
 
 Beispiel:
-`http://localhost:8080/SmartDataTest/smartdata/storage/getCollections?name=smartmonitoring`
+`localhost:8080/SmartDataTest/smartdata/storage/getCollections?name=smartmonitoring&exclude='label_labels','label_observedobject','map_pictures','map_pictures_join_oo','schemes','schemes_visuals','tbl_card','tbl_datatype','tbl_locations'`
+
+
+
 
 ## Funktion 3: Einen Storage löschen
 
@@ -33,18 +82,5 @@ Ausnahmen:
 1. Es gibt den Storage nicht
    * Es wird mit Status NOT_MODIFIED geantwortet
 
-## Funktion 4: Fähigkeiten des Storage abfragen
 
-1. Es wird eine Liste der Fähigkeiten und der Versionen ausgegeben
-   * **testGetAbilities()**
 
-Ausnahmen:
-1. Der Storage hat keine Fähigkeiten
-   * Es wird eine leere Liste zurückgegeben.
-
-## Funktion 4: Abfragen der Collections, mit Ausschluss
-
-1. Es wird eine Liste aller Collections im angegebenen Storage zurückgegeben. Dabei werden Collections, die im Parameter "exclude" angegeben wurden, ignoriert.
-
-Beispiel:
-`localhost:8080/SmartDataTest/smartdata/storage/getCollections?name=smartmonitoring&exclude='label_labels','label_observedobject','map_pictures','map_pictures_join_oo','schemes','schemes_visuals','tbl_card','tbl_datatype','tbl_locations'`
