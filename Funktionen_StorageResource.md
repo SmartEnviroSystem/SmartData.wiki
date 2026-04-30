@@ -63,24 +63,30 @@ Exceptions:
 Testcases:
    * **testGetCollectionsNoOne()**
 
-## Function 4: Abfragen der Collections, mit Ausschluss
+## Function 4: Get a list of collections but don't list some
 
-1. Es wird eine Liste aller Collections im angegebenen Storage zurückgegeben. Dabei werden Collections, die im Parameter "exclude" angegeben wurden, ignoriert.
+URL: `{{base_url}}/{{smartdata}}/smartdata/storage/getCollections?name=teststorage&exclude='label_labels','label_observedobject','tbl_datatype','tbl_locations'`
 
-Beispiel:
-`localhost:8080/SmartDataTest/smartdata/storage/getCollections?name=smartmonitoring&exclude='label_labels','label_observedobject','map_pictures','map_pictures_join_oo','schemes','schemes_visuals','tbl_card','tbl_datatype','tbl_locations'`
+1. Sending GET request
+  * Resulting list contains all collection but not that ones stated at exclude
+  * Response state: 200 OK
 
+## Function 5: Delete a Storage
 
+URL: `{{base_url}}/{{smartdata}}/smartdata/storage/delete?name=teststorage`
 
+Method: DELETE
 
-## Funktion 3: Einen Storage löschen
+1. Sending delete requet
+   * Storage is remove from database
+   * Response state: 200 OK
 
-1. Es wird der angegebene Storage mit allen Collections gelöscht
+Testcases:
    * **testDeleteStorage()**
 
-Ausnahmen:
-1. Es gibt den Storage nicht
-   * Es wird mit Status NOT_MODIFIED geantwortet
+Exeptions:
+1. Storage does not exists
+   * Response state: NOT_MODIFIED
 
 
 
