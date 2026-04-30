@@ -230,7 +230,7 @@ Testcase:
 
 ## Function 11: Create a collection with forign keys
 
-URL:
+URL: `/smartdata/collection/testcollection_references?storage=teststorage`
 
 Method: POST
 
@@ -255,19 +255,19 @@ Exception:
   * Response state: 500 INTERNAL SERVER ERROR (subject to change)
 
 
+## Function 12: Get the forign keys of an collection
 
+URL:
 
-
-## Function 12: Abfragen der Fremdschlüssel einer Collection
+Method: GET
 
 1. Es sollen die Fremdschlüssel einer Collection aufgelistet werden
-    * Es muss eine Collection, die Fremdschlüssel kennt abgefragt werden
-    * In der Auflistung der Attribute werden mit refName, refStorage, refAttribute, refOnUpdate, refOnDelete die Eigenschaften des Fremdschlüssels ausgegeben
+    * Listed attribtues with: refName, refStorage, refAttribute, refOnUpdate, refOnDelete at referenced attributes
 
-Ausnahmen:
-Es werden dieselben Ausnahmen angewendet, wie beim Abfragen von Collections ohne Fremdschlüssel
+Exeptions:
+Same as with requestion definitons without references
 
-Beispiel Antwort:
+Example response:
 ```{
   "name": "tbl_file_join_oo",
   "attributes": [
@@ -287,15 +287,15 @@ Beispiel Antwort:
     ...
 ```
 
+## Function 13: Get all references from and to a collection
 
-## Function 13: Abfragen aller Referenzen zu und von einer Collection
+Lists all incomming and outgoing referneces.
 
-Fragt die Referenzen von und zu einer Collection ab und listet sie auf.
+URL: `{{base_url}}/{{smartdata}}/smartdata/collection/testcollection_ts/references?storage=teststorage`
 
-Beispiel:
-https://scl.fh-bielefeld.de/SmartDataAirquality/smartdata/collection/tbl_observedobject/references?storage=smartmonitoring
+Method: GET
 
-Antwort:
+Example response:
 ```
 {"references": [
     {
