@@ -1,6 +1,6 @@
 # RecordsResource: Get Datasets API
 
-## Funktion 3: Datensätze abrufen
+## Funktion 1: Datensätze abrufen
 
 1. Abfrage aller verfügbaren Datensätze
    * **testGetSets()**
@@ -16,7 +16,7 @@ Ausnahmen:
 3. Es sind keine Datensätze vorhanden
    * Es wird eine leere Liste geliefert
 
-## Funktion 4: Abfrage nur eines Attributes aus den Datensätzen
+## Funktion 2: Abfrage nur eines Attributes aus den Datensätzen
 
 1. Es wird in einer Anfrage mit abgegeben, welches Attribut zurückgeliefert werden sollen
    *  http://epigraf01.ad.fh-bielefeld.de:28080/SmartDataTeststand/smartdata/records/tbl_observedobject?storage=smartmonitoring&includes=attribut1
@@ -29,7 +29,7 @@ Ausnahmen:
    * Es wird mit dem Datensatzids geantwortet
    * Die Antwort enthält eine entsprechende Warnung
 
-## Funktion 5: Angabe der gewünschten Attribute
+## Funktion 3: Angabe der gewünschten Attribute
 
 1. Es wird in einer Anfrage mit abgegeben, welche Attribute zurückgeliefert werden sollen
    *  http://epigraf01.ad.fh-bielefeld.de:28080/SmartDataTeststand/smartdata/records/tbl_observedobject?storage=smartmonitoring&includes=attribut1,attribut2
@@ -41,7 +41,7 @@ Ausnahmen:
    * Es werden die Daten der existierenden Attribute zurückgegeben
    * Die Antwort enthält eine Warnung für die nicht existenden Attribute
 
-## Funktion 6: Anzahl der abgefragten Datensätze einschränken
+## Funktion 4: Anzahl der abgefragten Datensätze einschränken
 
 1. Die Anzahl der abgefragten Datensätze kann eingeschränkt werden
    * **testGetSetsLimit()**
@@ -55,7 +55,7 @@ Ausnahmen:
    * **testGetSetsNegativeLimit()**
    * Es wird mit Status 406 und einer entsprechenden Fehlermeldung geantwortet
 
-## Funktion 7: Harte Abfragebeschränkung
+## Funktion 5: Harte Abfragebeschränkung
 
 Vorbedingung:
 * In der Konfigurationsdatei wurde der Eintrag "hardLimit" gesetzt
@@ -65,7 +65,7 @@ Vorbedingung:
    * Es werden nur so viele Datensätze zurückgeliefert wie das Hardlimit erlaubt
    * In der Antwort wird eine entsprechende Warnung mitgeliefert
 
-## Funktion 8: Sortierung der abgefragten Datensätze
+## Funktion 6: Sortierung der abgefragten Datensätze
 
 1. Es wird angegeben, wonach und wie sortiert werden soll
    * **testGetSetsWithOrderDESC()**
@@ -83,3 +83,11 @@ Ausnahmen:
    * Es werden die Daten zurück geliefert inkl. des Messwerts nach dem sortiert wurde
 3. Es wurde eine ungültige Angabe bei der Sortierart gemacht werden
    * Die Daten werden nach ASC sortiert zurück geliefert
+
+## Funktion 7: Get data paginated
+This function delivers data as pages with a given size. For example page=1 and size=10 will deliver the first 10 datases. page=2 will deliver dataserts 11 till 20.
+
+1. Give page size and page number
+   * http://epigraf01.ad.fh-bielefeld.de:28080/SmartDataTeststand/smartdata/records/tbl_observedobject?storage=smartmonitoring&page=N&size=10
+   * Delivers page N with X datasets.
+   * use order to get deterministic lists
